@@ -1,0 +1,343 @@
+.company-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1c1917;
+  color: white;
+  padding: 2rem 1rem;
+}
+
+.company-content {
+  text-align: center;
+  max-width: 80rem;
+  width: 100%;
+}
+
+.company-title {
+  font-size: 1.875rem;
+  margin-bottom: 1.5rem;
+  font-family: 'Cairo', 'Changa', sans-serif;
+}
+
+.company-text {
+  color: #a8a29e;
+  margin-bottom: 1.5rem;
+}
+
+.company-count {
+  color: #fca5a5;
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+}
+
+.company-reports-section {
+  margin-top: 2rem;
+}
+
+.company-search-wrapper {
+  position: relative;
+  max-width: 36rem;
+  margin: 0 auto 2rem;
+}
+
+.company-search-icon {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #a8a29e;
+  pointer-events: none;
+}
+
+.company-search-input {
+  width: 100%;
+  padding: 0.875rem 3rem 0.875rem 1rem;
+  background-color: rgba(28, 25, 23, 0.8);
+  border: 2px solid rgba(127, 29, 29, 0.3);
+  border-radius: 0.5rem;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.company-search-input:focus {
+  outline: none;
+  border-color: #991b1b;
+  box-shadow: 0 0 0 3px rgba(127, 29, 29, 0.3);
+}
+
+.company-search-input::placeholder {
+  color: #78716c;
+}
+
+.company-reports-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.company-report-card {
+  background-color: rgba(28, 25, 23, 0.8);
+  border: 2px solid rgba(127, 29, 29, 0.3);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: right;
+  transition: all 0.2s;
+}
+
+.company-report-card:hover {
+  border-color: #991b1b;
+  transform: translateY(-4px);
+}
+
+.company-report-name {
+  color: white;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+
+.company-report-info {
+  margin-bottom: 1rem;
+}
+
+.company-report-info p {
+  color: #d6d3d1;
+  font-size: 0.875rem;
+  margin: 0.5rem 0;
+}
+
+.company-report-info span {
+  color: #a8a29e;
+  font-weight: 500;
+}
+
+.company-view-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem;
+  background-color: rgba(127, 29, 29, 0.3);
+  border: 1px solid #7f1d1d;
+  border-radius: 0.5rem;
+  color: #fca5a5;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+}
+
+.company-view-btn:hover {
+  background-color: rgba(127, 29, 29, 0.5);
+  color: white;
+}
+
+.company-back-btn {
+  color: #fca5a5;
+  background: rgba(127, 29, 29, 0.3);
+  border: 1px solid #7f1d1d;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 1rem;
+  margin-top: 2rem;
+}
+
+.company-back-btn:hover {
+  background-color: rgba(127, 29, 29, 0.5);
+  color: white;
+}
+
+/* Modal Styles */
+.company-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.company-modal {
+  background-color: rgba(28, 25, 23, 0.98);
+  border: 2px solid rgba(127, 29, 29, 0.5);
+  border-radius: 0.75rem;
+  max-width: 48rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.company-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(127, 29, 29, 0.3);
+  position: sticky;
+  top: 0;
+  background-color: rgba(28, 25, 23, 0.98);
+  z-index: 10;
+}
+
+.company-modal-title {
+  color: white;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.company-modal-close {
+  width: 2rem;
+  height: 2rem;
+  background-color: rgba(127, 29, 29, 0.3);
+  border: 1px solid #7f1d1d;
+  border-radius: 0.375rem;
+  color: #fca5a5;
+  cursor: pointer;
+  font-size: 1.5rem;
+  line-height: 1;
+  transition: all 0.2s;
+}
+
+.company-modal-close:hover {
+  background-color: rgba(127, 29, 29, 0.5);
+  color: white;
+}
+
+.company-modal-content {
+  padding: 1.5rem;
+  text-align: right;
+}
+
+.company-modal-section {
+  margin-bottom: 2rem;
+}
+
+.company-modal-section h3 {
+  color: #fca5a5;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(127, 29, 29, 0.3);
+}
+
+.company-modal-section p {
+  color: #e7e5e4;
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.company-modal-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.company-modal-images img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 2px solid rgba(127, 29, 29, 0.3);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.company-modal-images img:hover {
+  border-color: #991b1b;
+  transform: scale(1.05);
+}
+
+/* Schedule Visit Styles */
+.company-schedule-visit {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(127, 29, 29, 0.3);
+}
+
+.company-schedule-icon {
+  width: 1rem;
+  height: 1rem;
+  color: #fca5a5;
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.company-schedule-input {
+  width: 100%;
+  padding: 0.75rem 2.5rem 0.75rem 0.75rem;
+  background-color: rgba(28, 25, 23, 0.6);
+  border: 1px solid rgba(127, 29, 29, 0.3);
+  border-radius: 0.375rem;
+  color: white;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.company-schedule-input:focus {
+  outline: none;
+  border-color: #991b1b;
+  background-color: rgba(28, 25, 23, 0.8);
+}
+
+.company-schedule-input::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+.company-schedule-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #ca8a04;
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.company-schedule-btn:hover {
+  background-color: #a16207;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(202, 138, 4, 0.3);
+}
+
+.company-scheduled-info {
+  background-color: rgba(34, 197, 94, 0.1);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.company-scheduled-info p {
+  margin: 0.25rem 0;
+  color: #86efac;
+  font-size: 0.875rem;
+}
+
+.company-scheduled-info p:first-child {
+  font-weight: 600;
+}

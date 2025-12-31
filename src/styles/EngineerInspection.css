@@ -1,0 +1,362 @@
+.engineer-inspection-container {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background-color: #0c0a09;
+}
+
+.engineer-inspection-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.engineer-inspection-bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.2;
+}
+
+.engineer-inspection-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom right,
+    rgba(12, 10, 9, 0.95),
+    rgba(69, 10, 10, 0.9),
+    rgba(28, 25, 23, 0.95)
+  );
+}
+
+/* Decorative Elements */
+.engineer-inspection-glow-top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24rem;
+  height: 24rem;
+  background-color: rgba(127, 29, 29, 0.1);
+  filter: blur(96px);
+  border-radius: 9999px;
+}
+
+.engineer-inspection-glow-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 24rem;
+  height: 24rem;
+  background-color: rgba(41, 37, 36, 0.1);
+  filter: blur(96px);
+  border-radius: 9999px;
+}
+
+/* Main Content */
+.engineer-inspection-content {
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+/* Header Section */
+.engineer-inspection-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.engineer-inspection-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.engineer-inspection-logo-icon {
+  width: 3rem;
+  height: 3rem;
+  background-color: rgba(127, 29, 29, 0.3);
+  border: 2px solid #991b1b;
+  transform: rotate(45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.engineer-inspection-title {
+  font-family: 'Cairo', 'Changa', sans-serif;
+  letter-spacing: 0.02em;
+  color: white;
+  margin: 1rem 0;
+  font-size: 2.25rem;
+}
+
+@media (min-width: 768px) {
+  .engineer-inspection-title {
+    font-size: 3rem;
+  }
+}
+
+.engineer-inspection-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.engineer-inspection-divider-line {
+  width: 3rem;
+  height: 2px;
+  background-color: #991b1b;
+}
+
+.engineer-inspection-divider-diamond {
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: #991b1b;
+  transform: rotate(45deg);
+}
+
+.engineer-inspection-subtitle {
+  color: rgba(254, 202, 202, 0.8);
+  font-size: 1.125rem;
+}
+
+/* Card */
+.engineer-inspection-card {
+  width: 100%;
+  max-width: 28rem;
+  background-color: rgba(28, 25, 23, 0.8);
+  backdrop-filter: blur(12px);
+  border: 2px solid rgba(127, 29, 29, 0.3);
+  border-radius: 0.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.engineer-inspection-card-header {
+  padding: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.engineer-inspection-card-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fecaca;
+  margin-bottom: 0.75rem;
+}
+
+.engineer-inspection-card-title {
+  color: white;
+  font-size: 1.5rem;
+}
+
+.engineer-inspection-card-description {
+  color: #d6d3d1;
+  font-size: 0.875rem;
+}
+
+.engineer-inspection-card-content {
+  padding: 0 1.5rem 1.5rem;
+}
+
+/* Form */
+.engineer-inspection-form {
+  margin-top: 1rem;
+}
+
+.engineer-inspection-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.engineer-inspection-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #e7e5e4;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.engineer-inspection-label-icon {
+  width: 1rem;
+  height: 1rem;
+  color: #fca5a5;
+}
+
+/* Radio Buttons */
+.engineer-inspection-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.engineer-inspection-radio-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #e7e5e4;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.engineer-inspection-radio {
+  width: 1.125rem;
+  height: 1.125rem;
+  border: 2px solid #57534e;
+  border-radius: 50%;
+  background-color: rgba(41, 37, 36, 0.5);
+  cursor: pointer;
+  appearance: none;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.engineer-inspection-radio:checked {
+  border-color: #991b1b;
+  background-color: rgba(127, 29, 29, 0.3);
+}
+
+.engineer-inspection-radio:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: #991b1b;
+}
+
+.engineer-inspection-radio:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(127, 29, 29, 0.3);
+}
+
+/* File Input */
+.engineer-inspection-file-input-wrapper {
+  position: relative;
+}
+
+.engineer-inspection-file-input {
+  position: absolute;
+  width: 0.1px;
+  height: 0.1px;
+  opacity: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.engineer-inspection-file-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: rgba(41, 37, 36, 0.5);
+  border: 1px dashed #57534e;
+  border-radius: 0.375rem;
+  color: #d6d3d1;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.engineer-inspection-file-label:hover {
+  border-color: #991b1b;
+  background-color: rgba(127, 29, 29, 0.1);
+}
+
+.engineer-inspection-file-input:focus + .engineer-inspection-file-label {
+  border-color: #991b1b;
+  box-shadow: 0 0 0 3px rgba(127, 29, 29, 0.3);
+}
+
+/* Image Preview */
+.engineer-inspection-preview {
+  margin-top: 0.75rem;
+  border: 2px solid rgba(127, 29, 29, 0.3);
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  background-color: rgba(28, 25, 23, 0.5);
+}
+
+.engineer-inspection-preview-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  border-radius: 0.375rem;
+}
+
+/* Actions */
+.engineer-inspection-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.engineer-inspection-submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  background-color: #7f1d1d;
+  color: white;
+  padding: 0.75rem 1rem;
+  border: 1px solid #991b1b;
+  border-radius: 0.375rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.engineer-inspection-submit-btn:hover {
+  background-color: #991b1b;
+}
+
+.engineer-inspection-back-btn {
+  width: 100%;
+  color: #a8a29e;
+  background: rgba(41, 37, 36, 0.3);
+  border: 1px solid #57534e;
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+}
+
+.engineer-inspection-back-btn:hover {
+  background-color: rgba(41, 37, 36, 0.5);
+  color: #fca5a5;
+}
+
+/* Bottom Decorative Line */
+.engineer-inspection-bottom-line {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  height: 4px;
+  background: linear-gradient(
+    to left,
+    transparent,
+    rgba(127, 29, 29, 0.5),
+    transparent
+  );
+}

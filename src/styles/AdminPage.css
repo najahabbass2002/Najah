@@ -1,0 +1,36 @@
+.admin-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1c1917;
+  color: white;
+}
+
+.admin-content {
+  text-align: center;
+}
+
+.admin-title {
+  font-size: 1.875rem;
+  margin-bottom: 1rem;
+  font-family: 'Cairo', 'Changa', sans-serif;
+}
+
+.admin-text {
+  color: #a8a29e;
+  margin-bottom: 1.5rem;
+}
+
+.admin-back-btn {
+  color: #fca5a5;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+  font-size: 1rem;
+}
+
+.admin-back-btn:hover {
+  color: #fecaca;
+}
